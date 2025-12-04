@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO-DO LIST</title>
+
+    <link rel="stylesheet" href="./css/fontawesome.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <nav>
+        <div id="logo">
+            <img src="./images/todolist.jpg" alt="TO-DO LIST">
+        </div>
+        <div id="menu">
+            <a href="#" id="menu_add">
+                <i class="fas fa-plus"></i>
+            </a>
+        </div>
+    </nav>
+
+    <section id="app_form" class="hide">
+        <form name="form_todolist" method="POST" action="#">
+            <fieldset>
+                <legend>Information sur la tache</legend>
+
+                <div class="form_left">
+                    <input type="hidden" name="reference" id="reference" value="">
+
+                    <p class="field">
+                        <label for="objet">Objet</label>
+                        <br>
+                        <input type="text" name="objet" id="objet" required>
+                    </p>
+
+                    <p class="field">
+                        <label for="priorite">Priorite</label>
+                        <br>
+                        <select name="priorite" id="priorite">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                    </p>
+
+                    <p class="field">
+                        <label for="date">Date d'echeance</label>
+                        <br>
+                        <input type="date" name="date" id="date" placeholder="JJ/MM/AAAA" required>
+                    </p>
+                </div>
+
+                <div class="form_right">
+                    <p class="field">
+                        <label for="description">Description</label>
+                        <br>
+                        <textarea name="description" id="description" placeholder="En quoi consiste cette tache" required></textarea>
+                    </p>
+                    
+                    <p class="button">
+                        <input type="reset" name="annuler" id="annuler" value="Annuler">
+                        <input type="submit" name="enregistrer" id="enregistrer" value="Enregistrer">
+                    </p>
+                </div>
+            </fieldset>
+        </form>
+    </section>
+
+    <section id="app_list">
+        <div class="search">
+            <i class="fas fa-search"></i>
+            <input type="search" name="search" id="search" placeholder="Rechercher une tache...">
+        </div>
+
+        <div id="elements">
+        </div>
+    </section>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
